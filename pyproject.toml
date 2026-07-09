@@ -1,0 +1,32 @@
+[project]
+name = "apm-nplusone-detector"
+version = "1.0.0"
+description = "Finds real N+1 query problems in Elastic APM data by measuring within-transaction query repeats"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Selman Gülmez", email = "unseensenpai@hotmail.com" }]
+keywords = ["apm", "elasticsearch", "n+1", "sql", "performance", "profiling"]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Monitoring",
+]
+
+dependencies = ["requests>=2.32"]
+
+[project.optional-dependencies]
+# backfill.py streams ~300 MB legacy reports instead of loading them into memory
+backfill = ["ijson>=3.5"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Repository = "https://github.com/unseensenpai/elastic-sql-scraper"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
+addopts = "-q"

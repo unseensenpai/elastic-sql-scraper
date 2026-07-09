@@ -1,0 +1,9 @@
+{
+  "elastic_url": "http://elastic-host:9200",
+  "target_services": ["MyService-Prod", "MyOtherService-Prod"],
+  "batch_size": 10000,
+  "lookback_minutes": 1440,
+  "start_time": null,
+  "max_docs": 2000000,
+  "min_calls": 2
+}

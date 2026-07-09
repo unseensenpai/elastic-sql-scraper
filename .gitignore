@@ -1,0 +1,41 @@
+# --- Generated reports -------------------------------------------------------
+# Analysis output, not source. Also contains endpoint and SQL names.
+*_apm_report.json
+*_apm_report_summary.md
+*_apm_report_v2.json
+
+# Archive of previous scrapes (can reach hundreds of MB)
+oldresults/
+
+# --- Internal documentation --------------------------------------------------
+# superpowers spec/plan files are local. Everything else under docs/
+# (architecture notes, runbooks) is tracked normally.
+docs/superpowers/
+
+# --- Local config ------------------------------------------------------------
+# Holds the Elastic URL and service names: internal infrastructure detail.
+# See config.example.json
+config.json
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# --- Editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,5 @@
+requests==2.32.3
+pytest==8.3.4
+
+# For backfill.py (streaming reads of the old ~300 MB reports)
+ijson==3.5.1
