@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/unseensenpai/elastic-sql-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/unseensenpai/elastic-sql-scraper/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
 Finds **real N+1 query problems** in Elastic APM data: endpoints running SQL inside a loop, endpoints that need eager loading, endpoints doing hundreds of round-trips because of lazy loading.
 
@@ -140,7 +140,7 @@ The rationale behind the formulas — and why span-cap detection is not simply `
 ## Requirements
 
 - Elasticsearch 7.x with APM indices (`apm-7.17.1-*`)
-- Python 3.9+
+- Python 3.10+
 - Transaction and span documents must fall inside the same time window
 
 If your index pattern differs, change `INDEX_PATTERN` in `scraper.py`.
@@ -289,7 +289,7 @@ Formüllerin gerekçesi ve span tavanı tespitinin neden `max()` olmadığı `an
 ## Gereksinimler
 
 - Elasticsearch 7.x, APM index'leri (`apm-7.17.1-*`)
-- Python 3.9+
+- Python 3.10+
 - Transaction ve span dökümanları aynı zaman penceresinde olmalı
 
 Index pattern farklıysa `scraper.py` içindeki `INDEX_PATTERN` sabitini değiştir.

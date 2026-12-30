@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "Finds real N+1 query problems in Elastic APM data by measuring within-transaction query repeats"
 readme = "README.md"
 license = { file = "LICENSE" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Selman Gülmez", email = "unseensenpai@hotmail.com" }]
 keywords = ["apm", "elasticsearch", "n+1", "sql", "performance", "profiling"]
 
@@ -16,12 +16,12 @@ classifiers = [
     "Topic :: System :: Monitoring",
 ]
 
-dependencies = ["requests>=2.32"]
+dependencies = ["requests>=2.33"]
 
 [project.optional-dependencies]
 # backfill.py streams ~300 MB legacy reports instead of loading them into memory
 backfill = ["ijson>=3.5"]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=9.0.3"]
 
 [project.urls]
 Repository = "https://github.com/unseensenpai/elastic-sql-scraper"
